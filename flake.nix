@@ -21,6 +21,10 @@
       arduinoDev = nixos-config.lib.mkArduinoDevShell;
     in
     {
+      apps.${system}.smoke-test = nixos-config.lib.mkArduinoSmokeTest {
+        inherit pkgs;
+      };
+
       devShells.${system} = {
         # ---------------------------------------------------------
         # 1️⃣ Default shell – VSCode + Arduino Maker Workshop
