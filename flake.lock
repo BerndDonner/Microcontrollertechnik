@@ -110,11 +110,11 @@
         "tio-src": "tio-src"
       },
       "locked": {
-        "lastModified": 1797943978,
-        "narHash": "sha256-wG9K4KVKM6N3zITjPU52ju6cfUnKp1rw9A/DxAI9BvI=",
+        "lastModified": 1798141168,
+        "narHash": "sha256-VP95e3Vxhbr/WtcfawyeIgrTmHJ7MivGbm134BSh3hE=",
         "owner": "BerndDonner",
         "repo": "NixOS-Config",
-        "rev": "dd4aefeb4edba70fb4b3eac00362c01085c1164d",
+        "rev": "2f5d039f968536c701724b72a4d355bfc3ed41fe",
         "type": "github"
       },
       "original": {
